@@ -1,0 +1,20 @@
+{
+  "name": "runware",
+  "package": "runware",
+  "version": "1.0.0",
+  "title": "مكتبة runware — مكتبة runware للغة APL للغة APL",
+  "description": "مكتبة runware للغة APL. كلمات عربية للغة APL تلف حزمة runware.",
+  "entry": "runware_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "runware"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "runware"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-runware"
+}
